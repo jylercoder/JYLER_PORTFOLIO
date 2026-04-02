@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Jeniffer Pius — collaborations, internships, and opportunities." />
+  <title>Contact | Jeniffer Pius</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">JP<span>.</span></a>
+      <ul id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="page-header slim">
+    <div class="page-header-inner">
+      <p class="page-label">// Contact</p>
+      <h1>Let&rsquo;s<br /><span class="highlight">Connect</span></h1>
+    </div>
+  </div>
+
+  <main class="inner-main">
+
+    <!-- Contact -->
+    <section class="content-section">
+      <div class="section-label">01 &mdash; Get in Touch</div>
+      <h2 class="section-heading">Reach Me Directly</h2>
+
+      <div class="contact-two-col">
+
+        <!-- Profile card -->
+        <div class="contact-profile-card">
+          <img src="Picture1.png" alt="Jeniffer Pius" class="cp-photo"
+            onerror="this.style.display='none';document.getElementById('cp-fb').style.display='flex';" />
+          <div class="cp-photo-fallback" id="cp-fb">JP</div>
+          <h3 class="cp-name">Jeniffer Mwikali Pius</h3>
+          <p class="cp-title">BSc. Agribusiness Mgmt &amp; Enterprise Dev &middot; JKUAT</p>
+          <p class="cp-id">AGA222-0133/2024 &middot; Kabati, Kitui, Kenya</p>
+          <div class="cp-links">
+            <a href="tel:+254705385869" class="cp-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.36 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.11 1.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 5.61 5.61l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 20.92 15.5z"/></svg>
+              0705 385 869
+            </a>
+            <a href="mailto:piusjeniffer38@gmail.com" class="cp-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              piusjeniffer38@gmail.com
+            </a>
+            <a href="https://github.com/jylercoder" target="_blank" rel="noopener noreferrer" class="cp-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              github.com/jylercoder
+            </a>
+          </div>
+        </div>
+
+        <!-- Message form -->
+        <div class="contact-form-wrap">
+          <h3 class="sub-heading">Send a Message</h3>
+          <!-- Replace action="#" with Formspree endpoint for real email delivery -->
+          <form action="#" method="POST" novalidate id="msg-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="c-name">Full Name</label>
+                <input type="text" id="c-name" name="name" placeholder="Your full name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="c-email">Email Address</label>
+                <input type="email" id="c-email" name="email" placeholder="you@example.com" required autocomplete="email" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="c-subject">Subject</label>
+              <input type="text" id="c-subject" name="subject" placeholder="What's this about?" required />
+            </div>
+            <div class="form-group">
+              <label for="c-message">Message</label>
+              <textarea id="c-message" name="message" placeholder="Write your message here…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="msg-btn">Send Message &rarr;</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Internship Request Form -->
+    <section class="content-section alt-section">
+      <div class="section-label">02 &mdash; Internship</div>
+      <h2 class="section-heading">Internship Request Form</h2>
+      <div class="internship-card">
+        <div class="intern-info">
+          <table class="intern-table">
+            <tbody>
+              <tr><th>Name</th><td>Jeniffer Mwikali Pius</td></tr>
+              <tr><th>Email</th><td><a href="mailto:piusjeniffer38@gmail.com">piusjeniffer38@gmail.com</a></td></tr>
+              <tr><th>Phone</th><td><a href="tel:+254705385869">0705 385 869</a></td></tr>
+              <tr><th>GitHub</th><td><a href="https://github.com/jylercoder" target="_blank" rel="noopener noreferrer">github.com/jylercoder</a></td></tr>
+              <tr><th>Address</th><td>Kabati, Kitui, Kenya</td></tr>
+              <tr>
+                <th>Preferred Dept.</th>
+                <td>
+                  <span class="dept-tag">Software Development</span>
+                  <span class="dept-tag">IT Support</span>
+                  <span class="dept-tag">Networking</span>
+                  <span class="dept-tag">Data Analytics</span>
+                </td>
+              </tr>
+              <tr><th>Date of Application</th><td>02 / 12 / 2025</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="intern-sig">
+          <p class="sig-label">Applicant Signature</p>
+          <div class="sig-line">
+            <em class="sig-name">Jeniffer Pius</em>
+          </div>
+          <p class="sig-title">Agribusiness &amp; IT Student</p>
+          <p class="sig-date">02 December 2025</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Referee -->
+    <section class="content-section">
+      <div class="section-label">03 &mdash; Reference</div>
+      <h2 class="section-heading">Referee</h2>
+      <div class="referee-card">
+        <div class="ref-icon">📋</div>
+        <div class="ref-details">
+          <h3>Dianah Ukiru</h3>
+          <p class="ref-title">Lecturer</p>
+          <a href="tel:+254714398757" class="ref-link">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.36 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.11 1.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 5.61 5.61l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 20.92 15.5z"/></svg>
+            0714 398 757
+          </a>
+          <a href="mailto:dianahukiru@gmail.com" class="ref-link">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            dianahukiru@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 <a href="index.html">Jeniffer Pius</a> &mdash; Built with HTML5 &amp; CSS3</p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    hamburger.addEventListener('click', () => navMenu.classList.toggle('open'));
+    navMenu.querySelectorAll('a').forEach(l => l.addEventListener('click', () => navMenu.classList.remove('open')));
+
+    document.getElementById('msg-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = document.getElementById('msg-btn');
+      btn.textContent = '✓ Message Sent!';
+      btn.style.background = 'var(--accent2)';
+      btn.style.borderColor = 'var(--accent2)';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = 'Send Message →';
+        btn.style.background = '';
+        btn.style.borderColor = '';
+        btn.disabled = false;
+        this.reset();
+      }, 4000);
+    });
+  </script>
+</body>
+</html>
